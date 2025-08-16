@@ -1,0 +1,24 @@
+{
+  "name": "Puppeteer Challenge",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: Todo : Add unit  tests\" && exit 1",
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "clean": "rm -rf node_modules dist package-lock.json"
+  },
+  "keywords": [],
+  "author": "Vinith Raj",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "puppeteer": "^24.15.0"
+  },
+  "devDependencies": {
+    "@types/node": "^24.1.0",
+    "prettier": "^3.6.2",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.8.3"
+  }
+}
